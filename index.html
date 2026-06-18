@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sürpriz!</title>
+</head>
+<body style="text-align: center; margin-top: 50px;">
+
+    <button id="butonum" onclick="videoyuAc()" style="padding: 20px 40px; font-size: 25px; background-color: red; color: white; border: none; cursor: pointer;">
+        Buraya Tıkla!
+    </button>
+
+    <div id="videoAlani" style="display: none; margin-top: 20px;">
+        <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/l4SFiMrYplM?autoplay=1&controls=0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+    </div>
+
+    <script>
+      function videoyuAc() {
+        document.getElementById("butonum").style.display = "none";
+        document.getElementById("videoAlani").style.display = "block";
+      }
+    </script>
+</body>
+</html>
